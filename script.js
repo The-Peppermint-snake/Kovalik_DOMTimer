@@ -4,11 +4,11 @@ const resetT = document.getElementById("resetTimer");
 const timer = document.getElementById("timer");
 
 let timeNum = 0;
-let timeID;
 let prevTime;
+let timeID = undefined;
 
 function startTimer() {
-    if (timeID != false) {
+    if (!timeID) {
         timeID = window.setInterval(function() {
             timeNum++;
             timer.innerHTML = timeNum;
